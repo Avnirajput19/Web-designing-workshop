@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Simple form 
+        </title>
+    </head>
+    <body>
+        <h2>Registration Form</h2>
+        <form action="#" method="post">
+            <p>Name: <input type="text" name="name"></p>
+            <p>Email: <input type="email" name="email"></p>
+            <p>Gender: 
+                <input type="radio" name="gender" value="male">
+                <input type="radio" name="gender" value="female">
+            </p>
+            <p>Course:
+                
+            </p>
+
+        </form>
+    </body>
+</html>
