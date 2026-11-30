@@ -7,7 +7,7 @@
     </head>
     <body>
         <h2>Registration Form</h2>
-        <form action="#" method="post">
+        <form action="#" name="registrationForm" method="post">
             <p>Name: <input type="text" name="name"></p>
             <p>Email: <input type="email" name="email"></p>
             <p>Gender: 
