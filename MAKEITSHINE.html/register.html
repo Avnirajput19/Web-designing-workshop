@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Register | MakeitShine</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo">Makeit<span>Shine.</span></div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.html">Cart</a>
+                <a href="buy.html">Buy</a>
+                <a href="help.html">Help</a>
+                <a href="login.html">Login</a>
+                <a href="account.html">Account</a>
+            </nav>
+        </header>
+        <section class="section">
+            <div class="form-box login-box">
+                <h1>Create Account</h1>
+                <p class="subtitle">Join the MakeitShine community.</p>
+                <form action="#" method="get">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+                    <label for="password">Create Password</label>
+                    <input type="password" id="password" name="password" minlength="6" placeholder="Create a password" required>
+
+                    <label for="confirm">Confirm Password</label>
+                    <input type="password" id="confirm" name="confirm" minlength="6" placeholder="Confirm password" required>
+                    <div class="remember">
+                        <input type="checkbox" id="updates" name="updates">
+                        <label for="updates">Receive offers and updates</label>
+                    </div>
+                    <button type="submit" class="btn">Register</button>
+                    <p class="register-link">
+                        Already have an account?
+                        <a href="login.html">Login Here</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+        <footer>
+            <h2>MakeitShine.</h2>
+            <p>© 2027 MakeitShine</p>
+        </footer>
+    </body>
+</html>
